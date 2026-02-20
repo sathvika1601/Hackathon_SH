@@ -52,10 +52,10 @@ test.describe('Practo flows (POM)', () => {
     await corp.waitForReady();
 
     await corp.fillForm({
-      name: 'A.Praneetha',
+      name: 'Patlolla Sathvika Reddy',
       company: 'Textiles Industry',
       phone: '1234567890',
-      email: 'athukuripraneetha@gmail.com',
+      email: 'sathvikapatlolla@gmail.com',
       size: '501-1000',
       interest: 'Taking a demo',
     });
