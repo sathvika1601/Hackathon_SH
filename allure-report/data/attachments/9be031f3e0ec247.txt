@@ -1,0 +1,22 @@
+
+=== Cities Served (Diagnostics) ===
+1. Bangalore
+2. Hyderabad
+3. Chennai
+4. Mumbai
+5. Delhi
+6. Pune
+7. Kolkata
+8. Navi Mumbai
+9. Thane
+10. Gurgaon
+11. Noida
+12. Ahmedabad
+13. Chandigarh
+14. Ghaziabad
+15. Indore
+16. Jaipur
+17. Lucknow
+18. Patna
+19. Ernakulam
+20. Bhubaneswar and Coimbatore
